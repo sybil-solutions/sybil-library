@@ -2,12 +2,12 @@
 
 **https://library.sybilsolutions.ai/** — a quiet, installable reader for complete books, based on the navigation and reading UI of Bible.sybilsolutions.ai.
 
-The collection contains **121 complete English editions** and **3189 reading parts**, including Dante Alighieri’s *La Vita Nuova* and *The Divine Comedy*, Dostoevsky, Tolstoy, Chekhov, Gogol, Turgenev and Pushkin from Project Gutenberg, Blake’s original illustrated works, Kafka’s public-domain Ian Johnston stories, ancient religious classics, public-domain novels from Verne and Dickens through Wells, Lovecraft and Poe, and dark literature. See [SOURCE-STATUS.md](SOURCE-STATUS.md) for reading-list coverage and permissions-limited works that are not uploaded, and [LICENSES.md](LICENSES.md) for every imported book’s edition and licence.
+The collection contains **126 complete English editions** and **3470 reading parts**, including Dante Alighieri’s *La Vita Nuova* and *The Divine Comedy*, Dostoevsky, Tolstoy, Chekhov, Gogol, Turgenev and Pushkin from Project Gutenberg, Blake’s original illustrated works, Kafka’s public-domain Ian Johnston stories, ancient religious classics, public-domain novels from Verne and Dickens through Wells, Lovecraft and Poe, and dark literature. See [SOURCE-STATUS.md](SOURCE-STATUS.md) for reading-list coverage and permissions-limited works that are not uploaded, and [LICENSES.md](LICENSES.md) for every imported book’s edition and licence.
 
 ## What works
 
 - The Bible reader’s desktop spreads, page turns, mobile flow, swipe gestures, keyboard controls and bottom navigation.
-- 121 independently addressable books and 3189 original reading parts—not excerpts or summaries.
+- 126 independently addressable books and 3470 original reading parts—not excerpts or summaries.
 - Source block quotes set apart with Markdown-style quote rules, plus italics, stronger weights and small caps where the editions use them.
 - Real source covers, inline artwork, all 27 *Marriage of Heaven and Hell* plates, Blake’s engraved title page plus 21 *Job* illustrations, and local text/images for offline reading.
 - Browse covers or a list, filter by title or author, and sort by title, author or length. Separate shelves hold recent reads, bookmarks, the reading path and themed collections.

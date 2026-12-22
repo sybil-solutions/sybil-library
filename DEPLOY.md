@@ -15,7 +15,7 @@
 
 On 2026-12-22, Cloudflare Pages deployed `cc138b8f` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://90e58ddf.sybil-library.pages.dev/data/library.json)
+[deployment catalogue](https://13b64f55.sybil-library.pages.dev/data/library.json)
 both returned HTTPS 200 with **122 books and 3,319 reading parts**, including
 **Resurrection** (Leo Tolstoy, translated by Louise Maude, Project Gutenberg #1938, 130 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
