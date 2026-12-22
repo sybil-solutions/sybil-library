@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://86317981.sybil-library.pages.dev**
+- Current production deployment: **https://30f83415.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-22, Cloudflare Pages deployed `86317981` to production on `main`.
+On 2026-12-22, Cloudflare Pages deployed `30f83415` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://86317981.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **127 books and 3,520 reading parts**, including
-**The Kreutzer Sonata and Other Stories** (Leo Tolstoy, translated by Benjamin Ricketson Tucker, Project Gutenberg #689, 50 parts).
+[deployment catalogue](https://30f83415.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **128 books and 3,535 reading parts**, including
+**The Mantle, and Other Stories** (Nikolai Gogol, translated by Claud Field, Project Gutenberg #36238, 15 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`ae149dd823434e6c43652fe4be0caa0de5b639ac4c21602bddd7ee4525c46ac2`.
-The shell version is `5f296a440e00` and the data version is `6200c7217fb1`. Book text and display headings both use Literata; Newsreader was removed.
+`7ed7e141ca5a32ea6455b019a481c848c7692386b09145ae63e32e4e2fc19ae1`.
+The shell version is `633fc8ee233a` and the data version is `c63c620e77a9`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 127 titles from the Library sheet.
+serves the catalogue of all 128 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
