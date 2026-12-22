@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://90e58ddf.sybil-library.pages.dev**
+- Current production deployment: **https://cc138b8f.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-22, Cloudflare Pages deployed `90e58ddf` to production on `main`.
+On 2026-12-22, Cloudflare Pages deployed `cc138b8f` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
 [deployment catalogue](https://90e58ddf.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **121 books and 3,189 reading parts**, including
-**The Scarlet Letter** (Nathaniel Hawthorne, Project Gutenberg #33, 25 parts).
+both returned HTTPS 200 with **122 books and 3,319 reading parts**, including
+**Resurrection** (Leo Tolstoy, translated by Louise Maude, Project Gutenberg #1938, 130 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`8675deccc77422c1443db21b77c25917ab32c4a12bc335a61c38bbb170da51b1`.
-The shell version is `0797d438d28d` and the data version is `da41b2625d06`. Book text and display headings both use Literata; Newsreader was removed.
+`36fe99fb00ceffb3c0b360acfb6dd955e1a22c2863d4f6a85c8351958b04eb93`.
+The shell version is `b5e5de580c9a` and the data version is `f22f06d02b94`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 121 titles from the Library sheet.
+serves the catalogue of all 122 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
@@ -52,7 +52,7 @@ notes, bookmarks, sharing, settings, sources, mobile navigation and reloads.
 
 `test/all-books.mjs` opens the first and last part of every book and verifies
 chapter titles and visible text or original artwork. The 121-book release
-passed all 13 local tests and all 242 local reading routes; live deployment
+passed all 13 local tests locally; live deployment
 verification confirmed the catalogue contents and digest on both hosts.
 
 ## Custom-domain setup
