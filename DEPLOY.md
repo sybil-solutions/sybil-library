@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://ab465354.sybil-library.pages.dev**
+- Current production deployment: **https://f2501828.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-22, Cloudflare Pages deployed `ab465354` to production on `main`.
+On 2026-12-22, Cloudflare Pages deployed `f2501828` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://ab465354.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **131 books and 3,679 reading parts**, including
-**The Three Musketeers** (Alexandre Dumas, Project Gutenberg #1257, 69 parts).
+[deployment catalogue](https://f2501828.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **133 books and 3,716 reading parts**, including
+**The Gradual Acceptance of the Copernican Theory of the Universe** (Dorothy Stimson, Project Gutenberg #35744, 16 parts) and **The Copernicus of Antiquity (Aristarchus of Samos)** (Thomas Little Heath, Project Gutenberg #58498, 21 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`a4c7205788adb964711aad74d1c0bc4d9f9cbe54d6c2d433d6e612350258940b`.
-The shell version is `4508763803a7` and the data version is `99e59c38b768`. Book text and display headings both use Literata; Newsreader was removed.
+`1ce3d8ad760a9f52c86a48ae60af3b250465464f5cdb969074c38e9db0ba8678`.
+The shell version is `fdfacd614e67` and the data version is `72212a2c17e1`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 131 titles from the Library sheet.
+serves the catalogue of all 133 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
