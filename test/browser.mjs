@@ -61,7 +61,7 @@ const vitaLibrary = vita + "?sheet=library";
 const catalogRows = ".s-library .library-book:not([data-place])";
 const launchArgs = ["--no-sandbox"];
 if (process.env.LIBRARY_HOST_RESOLVER_RULES) launchArgs.push("--host-resolver-rules=" + process.env.LIBRARY_HOST_RESOLVER_RULES);
-const browser = await chromium.launch({ executablePath: "/usr/bin/chromium", headless: true, args: launchArgs });
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || "/usr/bin/chromium", headless: true, args: launchArgs });
 const errors = [];
 const attachErrors = (page) => {
   page.on("pageerror", (error) => errors.push(error.message));
