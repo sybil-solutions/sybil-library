@@ -37,7 +37,7 @@ def asset_bytes(name, lock, release_dir):
     if release_dir:
         data = (release_dir / name).read_bytes()
     else:
-        url = f"https://github.com/{lock['repository']}/releases/download/{lock['version']}/{name}?release={lock['version']}"
+        url = f"https://github.com/{lock['repository']}/releases/download/{lock['version']}/{name}?sha={expected['sha256'][:12]}"
         data = fetch(url)
     if len(data) != expected["bytes"] or digest(data) != expected["sha256"]:
         raise SystemExit(f"{name}: sha256/size does not match registry.lock.json")
@@ -86,25 +86,49 @@ def sync(release_dir=None, content_dir=None):
                 if path.stat().st_size != entry["bytes"] or digest(path.read_bytes()) != entry["sha256"]:
                     raise SystemExit(f"release file differs from manifest: {entry['path']}")
 
-        for rel in RUNTIME_DIRS:
-            target = ROOT / "web" / rel
-            if target.exists():
-                shutil.rmtree(target)
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copytree(source_root / rel, target)
-        for rel in RUNTIME_FILES:
-            target = ROOT / "web" / rel
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(source_root / rel, target)
-
-    model_path = ROOT / "Model.js"
-    original = model_path.read_text(encoding="utf-8")
-    prefix = original[:original.index(MARKER)] if MARKER in original else original
-    if not model_tail.startswith(MARKER):
-        raise SystemExit("model-tail.js does not start with the library marker")
-    model_path.write_text(prefix + model_tail, encoding="utf-8")
-    for name, data in docs.items():
-        (ROOT / name).write_bytes(data)
+        model_path = ROOT / "Model.js"
+        original = model_path.read_text(encoding="utf-8")
+        prefix = original[:original.index(MARKER)] if MARKER in original else original
+        if not model_tail.startswith(MARKER):
+            raise SystemExit("model-tail.js does not start with the library marker")
+        stage = Path(tempfile.mkdtemp(dir=ROOT, prefix=".registry-stage-"))
+        backup = Path(tempfile.mkdtemp(dir=ROOT, prefix=".registry-backup-"))
+        applied = []
+        try:
+            for rel in RUNTIME_DIRS:
+                staged = stage / rel
+                staged.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copytree(source_root / rel, staged)
+            for rel in RUNTIME_FILES:
+                staged = stage / rel
+                staged.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(source_root / rel, staged)
+            (stage / "Model.js").write_text(prefix + model_tail, encoding="utf-8")
+            for name, data in docs.items():
+                (stage / name).write_bytes(data)
+            targets = [(stage / rel, ROOT / "web" / rel) for rel in (*RUNTIME_DIRS, *RUNTIME_FILES)]
+            targets += [(stage / "Model.js", ROOT / "Model.js")]
+            targets += [(stage / name, ROOT / name) for name in DOC_FILES]
+            for staged, target in targets:
+                held = None
+                if target.exists():
+                    held = backup / target.relative_to(ROOT)
+                    held.parent.mkdir(parents=True, exist_ok=True)
+                    os.replace(target, held)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                os.replace(staged, target)
+                applied.append((target, held))
+        except BaseException:
+            for target, held in reversed(applied):
+                if target.exists():
+                    if target.is_dir(): shutil.rmtree(target)
+                    else: target.unlink()
+                if held is not None:
+                    os.replace(held, target)
+            raise
+        finally:
+            shutil.rmtree(stage, ignore_errors=True)
+            shutil.rmtree(backup, ignore_errors=True)
     version = (ROOT / "web/data/version.txt").read_text().strip()
     print(f"synced {lock['version']}: {manifest['books']} books, {manifest['parts']} parts, data {version}")
 
