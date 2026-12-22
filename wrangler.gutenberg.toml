@@ -1,0 +1,13 @@
+name = "sybil-library-gutenberg"
+main = "worker/gutenberg.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+routes = [
+  { pattern = "library.sybilsolutions.ai/api/gutenberg/*", zone_name = "sybilsolutions.ai" }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sybil-library-gutenberg"
+database_id = "23456985-2eed-4ade-9157-6819e2923a86"

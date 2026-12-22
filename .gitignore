@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+dist/
+release/
+source/
+.cache/
+web/data/
+web/assets/covers/
+web/assets/books/
+web/assets/cover.jpg
+__pycache__/
+*.pyc

@@ -1,0 +1,18 @@
+{
+  "name": "sybil-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "library.sybilsolutions.ai \u2014 a quiet reader for complete public-domain books",
+  "scripts": {
+    "build": "python3 tools/build_web.py",
+    "test:books": "node test/all-books.mjs",
+    "test": "node --test test/",
+    "test:browser": "node test/browser.mjs",
+    "gutenberg:sync": "python3 tools/gutenberg_catalog.py --apply",
+    "registry:sync": "python3 tools/sync_registry.py"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

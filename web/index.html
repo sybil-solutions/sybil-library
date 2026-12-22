@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Vita Nuova · Library</title>
+<meta name="description" content="A quiet library of complete books. Read Dante Alighieri’s La Vita Nuova in English, translated by Dante Gabriel Rossetti, with the prefaces, poems and all 33 notes.">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0e0c" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="application-name" content="Library">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Library">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Vita Nuova · Library">
+<meta property="og:description" content="Dante’s The New Life, complete in English. A quiet reader with search, notes, bookmarks and page turns.">
+<meta property="og:url" content="https://library.sybilsolutions.ai/">
+<meta property="og:image" content="https://library.sybilsolutions.ai/assets/cover.jpg">
+<link rel="canonical" href="https://library.sybilsolutions.ai/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<script src="app/boot.js"></script>
+<link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="app/main.js">
+<link rel="modulepreload" href="app/core.js">
+<link rel="modulepreload" href="app/app.js">
+<link rel="modulepreload" href="app/data.js">
+<link rel="modulepreload" href="app/pages.js">
+<link rel="modulepreload" href="app/sheets.js">
+<link rel="modulepreload" href="app/pwa.js">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="page">
+  <header id="header"></header>
+  <main id="reader" aria-live="polite"></main>
+  <nav id="bar" aria-label="Reading parts and places"></nav>
+</div>
+<div id="layers"></div>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding: 2rem; font-family: Georgia, serif">This reader needs JavaScript to open the text. You can also <a href="https://www.gutenberg.org/ebooks/41085">read the source edition at Project Gutenberg</a>.</p></noscript>
+<script src="lib/model.js"></script>
+<script type="module" src="app/main.js"></script>
+</body>
+</html>
