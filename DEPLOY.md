@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://42e75fab.sybil-library.pages.dev**
+- Current production deployment: **https://f55637de.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-23, Cloudflare Pages deployed `42e75fab` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `f55637de` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://42e75fab.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **139 books and 4,135 reading parts**, including
-**On the Eve** (Ivan Turgenev, translated by Constance Garnett, Project Gutenberg #6902, 35 parts).
+[deployment catalogue](https://f55637de.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **140 books and 4,148 reading parts**, including
+**Rudin** (Ivan Turgenev, translated by Constance Garnett, Project Gutenberg #6900, 13 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`c953b15f26084bc8bcc3268815afecca0c66f86a88638ca0ae61953f2ada5e3f`.
-The shell version is `de795d943082` and the data version is `f53a1b238efe`. Book text and display headings both use Literata; Newsreader was removed.
+`2b7cb8f5138ced409202334489c1fe81542000e5d3449c319d2fb9d3924507cb`.
+The shell version is `96ae550aa091` and the data version is `f43460ab7ec7`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 139 titles from the Library sheet.
+serves the catalogue of all 140 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
