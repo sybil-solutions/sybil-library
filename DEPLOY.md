@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://d0860668.sybil-library.pages.dev**
+- Current production deployment: **https://b006cc13.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-22, Cloudflare Pages deployed `d0860668` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `b006cc13` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://d0860668.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **135 books and 3,900 reading parts**, including
-**The Count of Monte Cristo** (Alexandre Dumas, Project Gutenberg #1184, 118 parts).
+[deployment catalogue](https://b006cc13.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **136 books and 3,957 reading parts**, including
+**The Mysteries of Udolpho** (Ann Radcliffe, Project Gutenberg #3268, 57 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`f6a7f0918a7972e069b9e5fc658c9282968d9a8055bdf98b0b81636ab9906d2b`.
-The shell version is `5723c0c7012b` and the data version is `5cf88db14883`. Book text and display headings both use Literata; Newsreader was removed.
+`da436d0a56d72684b3e6680b1793979f4eeb7ebe35d52e8e7c4232231f18c47c`.
+The shell version is `5dbef2762d8e` and the data version is `6f4b227ce439`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 135 titles from the Library sheet.
+serves the catalogue of all 136 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
