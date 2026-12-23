@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://518b31de.sybil-library.pages.dev**
+- Current production deployment: **https://ef7a8139.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,15 +13,16 @@
 
 ## Verification
 
-On 2026-12-23, Cloudflare Pages deployed `518b31de` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `ef7a8139` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://518b31de.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **150 entries and 4,976 reading parts**, including
-**When Demons Surface — Chapter One Preview** (Steve Dabbs, Baker Books
-author-hosted preview used by permission of Baker Books, pp. 11–25).
+[deployment catalogue](https://ef7a8139.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **150 entries and 4,995 reading parts**, including
+the complete **When Demons Surface** by Steve Dabbs (Baker Books, 2024;
+personally purchased Google Play eBook, 20 reading parts, 56,536 words),
+replacing the earlier chapter-one preview.
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`869ffd5bfe04fe27a6cd127e42c0bd4e893b1af886da4051a909a3cda865988f`.
-The shell version is `a7546815ea6e` and the data version is `d2e57b2002bf`. Book text and display headings both use Literata; Newsreader was removed.
+`63b3bba997a1a20418ff5252ba78425a08a788cdaaf604faa3dcbb824a5aa4ff`.
+The shell version is `3253e3234242` and the data version is `d6ccffa6e2f0`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
 serves the catalogue of all 149 titles from the Library sheet.
