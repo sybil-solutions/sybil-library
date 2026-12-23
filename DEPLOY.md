@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://1a210768.sybil-library.pages.dev**
+- Current production deployment: **https://83f7a895.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-23, Cloudflare Pages deployed `1a210768` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `83f7a895` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://1a210768.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **144 books and 4,627 reading parts**, including
-**Les Misérables** (Victor Hugo, translated by Isabel Florence Hapgood, Project Gutenberg #135, 367 parts).
+[deployment catalogue](https://83f7a895.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **145 books and 4,687 reading parts**, including
+**Notre-Dame de Paris** (Victor Hugo, translated by Isabel Florence Hapgood, Project Gutenberg #2610, 60 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`1b0b0f1be475b31581c2e1213a72bd969568440084206b33e44d0355323a4899`.
-The shell version is `32646256fc4f` and the data version is `700a1fdc61a9`. Book text and display headings both use Literata; Newsreader was removed.
+`0a47f464a7a79a421cb50d0efe273cd86278ee4af5f608efab508aba7b436fbd`.
+The shell version is `243ca8261803` and the data version is `3c742e62b462`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 144 titles from the Library sheet.
+serves the catalogue of all 145 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
