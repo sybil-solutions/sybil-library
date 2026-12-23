@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://59fa1562.sybil-library.pages.dev**
+- Current production deployment: **https://e1f601a4.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-23, Cloudflare Pages deployed `59fa1562` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `e1f601a4` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://59fa1562.sybil-library.pages.dev/data/library.json)
-both returned HTTPS 200 with **141 books and 4,194 reading parts**, including
-**A House of Gentlefolk** (Ivan Turgenev, translated by Constance Garnett, Project Gutenberg #5721, 46 parts).
+[deployment catalogue](https://e1f601a4.sybil-library.pages.dev/data/library.json)
+both returned HTTPS 200 with **142 books and 4,222 reading parts**, including
+**Smoke** (Ivan Turgenev, translated by Constance Garnett, Project Gutenberg #40813, 28 parts).
 Both files matched the catalogue at upload time. Its SHA-256 digest was
-`3e51c572dcb231c7744a72bcf13ac977781f74bb420f43e10080454a8ba7fdf7`.
-The shell version is `3c54f1b16d3c` and the data version is `421c9ebbcea6`. Book text and display headings both use Literata; Newsreader was removed.
+`9d9357da8c6a653172ffb48bef5bf63a38849deaefcbe10c33a6d2410289d8ba`.
+The shell version is `0a9ec87ea31c` and the data version is `cd724b990b92`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
-serves the catalogue of all 141 titles from the Library sheet.
+serves the catalogue of all 142 titles from the Library sheet.
 The desktop Library sheet shows *La Vita Nuova*, credits Dante Gabriel Rossetti,
 marks part 3, and offers **Continue at part 3 · ¶3**. Opening that passage
 keeps `#/rossetti/vita-nuova/3/3` and reveals “I say that, from that time forward,
