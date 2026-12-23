@@ -18,11 +18,21 @@ self.addEventListener("install", (event) => {
 });
 
 // The page decides whether it can refresh now, using its current hash and UI.
+// Exception: clients that still hold the withdrawn full purchased edition must
+// be purged immediately, since its offline cache still contains copyrighted
+// text that is no longer served publicly.
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => key.startsWith("library-") && !KEEP.includes(key)).map((key) => caches.delete(key))))
-      .then(() => self.clients.claim())
+      .then(async (keys) => {
+        const heldWithdrawn = keys.includes("library-data-d6ccffa6e2f0") || keys.includes("library-shell-3253e3234242");
+        await Promise.all(keys.filter((key) => key.startsWith("library-") && !KEEP.includes(key)).map((key) => caches.delete(key)));
+        await self.clients.claim();
+        if (heldWithdrawn) {
+          const clients = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+          await Promise.all(clients.map((client) => client.navigate ? client.navigate(ROOT).catch(() => {}) : null));
+        }
+      })
   );
 });
 
