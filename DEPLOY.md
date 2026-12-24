@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://a36d87cc.sybil-library.pages.dev**
+- Current production deployment: **https://d4c68806.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,9 +13,9 @@
 
 ## Verification
 
-On 2026-12-23, Cloudflare Pages deployed `a36d87cc` to production on `main`.
+On 2026-12-23, Cloudflare Pages deployed `d4c68806` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://a36d87cc.sybil-library.pages.dev/data/library.json)
+[deployment catalogue](https://d4c68806.sybil-library.pages.dev/data/library.json)
 returned HTTPS 200 with **179 entries and 6,193 reading parts**, including
 **Uncle Silas: A Tale of Bartram-Haugh** (J. Sheridan Le Fanu, Project Gutenberg #14851, 67 parts), alongside the earlier editions and the author-permitted **When Demons Surface — Chapter One Preview**.
 The complete purchased copyrighted edition was removed from the public site
