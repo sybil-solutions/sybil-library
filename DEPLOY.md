@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://1e1caec9.sybil-library.pages.dev**
+- Current production deployment: **https://450d7231.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-26, Cloudflare Pages deployed `1e1caec9` to production on `main`.
+On 2026-12-26, Cloudflare Pages deployed `450d7231` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://1e1caec9.sybil-library.pages.dev/data/library.json)
-returned HTTPS 200 with **217 entries and 7,722 reading parts**, including
-**The Schoolmistress and Other Stories** (Anton Chekhov, translated by Constance Garnett, Project Gutenberg #1732, 21 parts), alongside the earlier editions and the author-permitted **When Demons Surface — Chapter One Preview**.
+[deployment catalogue](https://450d7231.sybil-library.pages.dev/data/library.json)
+returned HTTPS 200 with **218 entries and 7,791 reading parts**, including
+**The Torrents of Spring, First Love, and Mumu** (Ivan Turgenev, translated by Constance Garnett, Project Gutenberg #9911, 69 parts), alongside the earlier editions and the author-permitted **When Demons Surface — Chapter One Preview**.
 The complete purchased copyrighted edition was removed from the public site
 (retired asset paths overwritten with a local-only notice; prior deployment
 `ef7a8139` deleted) and is now carried solely by the local Omarchy Library
 plugin (127 books, including the complete 20-part *When Demons Surface*).
-Catalogue SHA-256 digest: `c0fcaa94dd83d734abf2e07d995d8d250adb83456d4c3984067ccb7bd2d35f14`. A service-worker activation purge was then deployed as `a650efd9`: clients holding the withdrawn full edition caches (`library-data-d6ccffa6e2f0` / `library-shell-3253e3234242`) have those caches deleted and are navigated to the preview catalogue.
-The shell version is `4a56211aed2c` and the data version is `04036ff53e59`. Book text and display headings both use Literata; Newsreader was removed.
+Catalogue SHA-256 digest: `13d1faf4874886b1a120d5bc2abbc276c795cb3d50ac4ec0091fd1c4c26e278a`. A service-worker activation purge was then deployed as `a650efd9`: clients holding the withdrawn full edition caches (`library-data-d6ccffa6e2f0` / `library-shell-3253e3234242`) have those caches deleted and are navigated to the preview catalogue.
+The shell version is `be543414963d` and the data version is `bd4f0fed46fb`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
 serves the catalogue of all 149 titles from the Library sheet.
