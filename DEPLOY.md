@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://59e83758.sybil-library.pages.dev**
+- Current production deployment: **https://50e2483b.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,17 +13,17 @@
 
 ## Verification
 
-On 2026-12-28, Cloudflare Pages deployed `59e83758` to production on `main`.
+On 2026-12-28, Cloudflare Pages deployed `50e2483b` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
-[deployment catalogue](https://59e83758.sybil-library.pages.dev/data/library.json)
-returned HTTPS 200 with **253 entries and 9,095 reading parts**, including
-**The Happy Prince and Other Tales** (Oscar Wilde, Project Gutenberg #902, 5 parts), alongside the earlier editions and the author-permitted **When Demons Surface — Chapter One Preview**.
+[deployment catalogue](https://50e2483b.sybil-library.pages.dev/data/library.json)
+returned HTTPS 200 with **254 entries and 9,116 reading parts**, including
+**The Picture of Dorian Gray** (Oscar Wilde, Project Gutenberg #174, 21 parts), alongside the earlier editions and the author-permitted **When Demons Surface — Chapter One Preview**.
 The complete purchased copyrighted edition was removed from the public site
 (retired asset paths overwritten with a local-only notice; prior deployment
 `ef7a8139` deleted) and is now carried solely by the local Omarchy Library
 plugin (127 books, including the complete 20-part *When Demons Surface*).
-Catalogue SHA-256 digest: `5f59f8ead85963aca1fe4310595631e878f06760916a4a6891faa2312a30b569`. A service-worker activation purge was then deployed as `a650efd9`: clients holding the withdrawn full edition caches (`library-data-d6ccffa6e2f0` / `library-shell-3253e3234242`) have those caches deleted and are navigated to the preview catalogue.
-The shell version is `1585969155a3` and the data version is `f2e8074681c7`. Book text and display headings both use Literata; Newsreader was removed.
+Catalogue SHA-256 digest: `9adf135c16c1ce50e8ddd6420a7611d84157d1da3cda05da2bc28bbf4eb53fa4`. A service-worker activation purge was then deployed as `a650efd9`: clients holding the withdrawn full edition caches (`library-data-d6ccffa6e2f0` / `library-shell-3253e3234242`) have those caches deleted and are navigated to the preview catalogue.
+The shell version is `ee932868d2e9` and the data version is `efd94f1f87f6`. Book text and display headings both use Literata; Newsreader was removed.
 
 [The Rossetti link](https://library.sybilsolutions.ai/#/rossetti/vita-nuova/3/3?sheet=library)
 serves the catalogue of all 149 titles from the Library sheet.
