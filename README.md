@@ -2,7 +2,7 @@
 
 **https://library.sybilsolutions.ai/** — a quiet, installable reader for complete books, based on the navigation and reading UI of Bible.sybilsolutions.ai.
 
-The collection contains **126 complete English editions** and **3470 reading parts**, including Dante Alighieri’s *La Vita Nuova* and *The Divine Comedy*, Dostoevsky, Tolstoy, Chekhov, Gogol, Turgenev and Pushkin from Project Gutenberg, Blake’s original illustrated works, Kafka’s public-domain Ian Johnston stories, ancient religious classics, public-domain novels from Verne and Dickens through Wells, Lovecraft and Poe, and dark literature. See [SOURCE-STATUS.md](SOURCE-STATUS.md) for reading-list coverage and permissions-limited works that are not uploaded, and [LICENSES.md](LICENSES.md) for every imported book’s edition and licence.
+The collection contains **256 complete English editions** and **9301 reading parts**, including the complete Second Edition English *Catechism of the Catholic Church*, Dante Alighieri’s *La Vita Nuova* and *The Divine Comedy*, Dostoevsky, Tolstoy, Chekhov, Gogol, Turgenev and Pushkin from Project Gutenberg, Blake’s original illustrated works, Kafka’s public-domain Ian Johnston stories, ancient religious classics, public-domain novels from Verne and Dickens through Wells, Lovecraft and Poe, and dark literature. See [SOURCE-STATUS.md](SOURCE-STATUS.md) for reading-list coverage and permissions-limited works that are not uploaded, and [LICENSES.md](LICENSES.md) for every imported book’s edition and licence.
 
 ## What works
 

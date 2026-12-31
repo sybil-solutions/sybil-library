@@ -4,7 +4,7 @@
 
 - Cloudflare Pages project: **sybil-library**
 - Production Pages URL: **https://sybil-library.pages.dev/**
-- Current production deployment: **https://115b1271.sybil-library.pages.dev**
+- Current production deployment: **https://b0d0c941.sybil-library.pages.dev**
 - Requested custom domain: **https://library.sybilsolutions.ai/** — **active**
 - DNS verification: **active**
 - Certificate validation: **active** (Google)
@@ -13,6 +13,16 @@
 
 ## Verification
 
+On 2026-12-31, Cloudflare Pages deployed `b0d0c941` to production on `main`.
+The [live catalogue](https://library.sybilsolutions.ai/data/library.json) returns
+HTTPS 200 with **256 entries and 9,301 reading parts**, now including the complete
+Second Edition English **Catechism of the Catholic Church** (114 parts, all
+paragraphs 1–2865, including the 2018 revision of paragraph 2267, with Apostolic
+Letter, Apostolic Constitution, Prologue, charts and Abbreviations) beside
+**Little Dorrit** and the earlier editions. Catalogue SHA-256 digest:
+`88cc7e919c4f3d7ed429bb208b621b36d0cff83c7a33ef8183741b31fb73e0bb`.
+`LIBRARY_BASE_URL=https://library.sybilsolutions.ai/ npm run test:books` passed:
+256 books, first and last parts opened across 512 routes with no browser errors.
 On 2026-12-28, Cloudflare Pages deployed `115b1271` to production on `main`.
 The [live catalogue](https://library.sybilsolutions.ai/data/library.json) and
 [deployment catalogue](https://115b1271.sybil-library.pages.dev/data/library.json)
